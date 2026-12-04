@@ -36,8 +36,3 @@ window.chicken = function () {
   sound_first.play();
   return "YAHHHHHHHHHHHHHHHHH..."
 }
-window.request = async function () {
-  const __response_to_css__ = await fetch('style.css')
-  const __response_to_html__ = await fetch('index.html')
-  const __response_to_js__ = await fetch('script.js')
-}
