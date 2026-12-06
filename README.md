@@ -50,3 +50,8 @@ there are hidden easter eggs inside the code! use the console and start using th
 - `descalá(); (turns everything to Spanish. not really it's only the greeting)`
 - `habibi(); (turns only the greeting to arabic)`
 - `english(); (returns to english)`
+
+> [!TIP]
+> our Community is a texan desert! please share this Link with your friends! we like it when our project gets seen!
+> 
+> *- commitcodes-cmd*
