@@ -89,7 +89,12 @@ p, .chat, span {
 .default:not(:active) {
   animation: notactive 0.2s ease-out forwards
 }
-
+.user[tab] {
+  position: absolute;
+  bottom: 100%;
+  background: var(--dark);
+  width: 100vw
+}
 @keyframes active { 
   0% {
     
