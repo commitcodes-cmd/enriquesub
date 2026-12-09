@@ -96,6 +96,7 @@ p, .chat, span {
   width: 100vw;
   display: flex;
   flex-direction: row;
+  z-index: 1000
 }
 @keyframes active { 
   0% {
