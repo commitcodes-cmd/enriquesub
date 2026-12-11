@@ -89,6 +89,9 @@ p, .chat, span {
 .default:not(:active) {
   animation: notactive 0.2s ease-out forwards
 }
+#chat-list {
+  background: linear-gradient(var(--dark-yellow), var(--blue-oceanic));
+}
 @keyframes active { 
   0% {
     
