@@ -36,3 +36,8 @@ window.chicken = function () {
   sound_first.play();
   return "YAHHHHHHHHHHHHHHHHH..."
 }
+const dm = document.getElementById("dm-btn")
+const fs = document.getElementById("f-s")
+dm.addEventListener("click", () => {
+   fs.insertAdjacentHTML('beforeend', "<div>hi</div>")
+})
