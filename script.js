@@ -39,5 +39,9 @@ window.chicken = function () {
 const dm = document.getElementById("dm-btn")
 const fs = document.getElementById("f-s")
 dm.addEventListener("click", () => {
-   fs.insertAdjacentHTML('beforeend', "<div>hi</div>")
+   fs.insertAdjacentHTML('afterend', `<div id="chat-list">
+        <ul>
+          
+        </ul>
+      </div>`)
 })
