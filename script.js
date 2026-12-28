@@ -44,4 +44,5 @@ dm.addEventListener("click", () => {
           
         </ul>
       </div>`)
+  dm.removeEventListener("click")
 })
