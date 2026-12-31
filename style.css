@@ -92,7 +92,7 @@ p, .chat, span {
 #chat-list {
   background: linear-gradient(var(--dark-yellow), var(--blue-oceanic));
   border-radius: 5px;
-  width: calc(500px + auto)
+  width: calc(500px - 100vw)
 }
 @keyframes active { 
   0% {
