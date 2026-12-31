@@ -44,4 +44,4 @@ window.chicken = function () {
 }
 const dm = document.getElementById("dm-btn")
 const fs = document.getElementById("f-s")
-dm.addEventListener("click", )
+dm.addEventListener("click", displayMessages)
