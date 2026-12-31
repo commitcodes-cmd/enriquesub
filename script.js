@@ -5,7 +5,8 @@ window.displayMessages = function (){
         <ul>
           
         </ul>
-      </div>`)
+      </div>`);
+  dm.removeEventListener("click", displayMessages)
 }
 const member = {
   "role": "member",
