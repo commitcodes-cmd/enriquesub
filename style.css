@@ -90,7 +90,7 @@ p, .chat, span {
   animation: notactive 0.2s ease-out forwards
 }
 #chat-list {
-  background: linear-gradient(var(--dark-yellow), var(--blue-oceanic));
+  background: linear-gradient(var(--dark), var(--blue-oceanic));
   border-radius: 5px;
   width: calc(500px - 100vw)
 }
